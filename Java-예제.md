@@ -1,4 +1,4 @@
-# 변수 예제
+# [변수 예제](https://github.com/dongkyunha/New-beginner/wiki/%EB%B3%80%EC%88%98-%EC%98%88%EC%A0%9C)
 
 # 연산자 예제
 
